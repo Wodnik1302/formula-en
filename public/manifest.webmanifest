@@ -1,0 +1,39 @@
+{
+  "name": "Формула EN — Английский RU → EN",
+  "short_name": "Формула EN",
+  "description": "Мобильный тренажёр английского языка с нуля до C1 для русскоязычных: понятные формулы, активный перевод RU → EN, озвучка, интервальные повторения и лаборатория ошибок.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "ru",
+  "background_color": "#F6F4EF",
+  "theme_color": "#1B4353",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
