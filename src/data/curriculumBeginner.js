@@ -1138,5 +1138,67 @@ export const BEGINNER_MODULES = [
         ],
       },
     ],
+   {
+    id: 'a0-daily-us',
+    level: 'A0',
+    order: 99,
+    title: 'Живые связки en-US: быт, дела и планы',
+    subtitle: 'Короткие американские фразы для реальной речи',
+    estMinutes: 6,
+    grammarTag: 'en-US chunks',
+    theory: {
+      summary:
+        'В американском английском носители часто опираются на готовые связки вместо сборки слов с нуля. Это звучит естественнее и экономит время.',
+      formulas: [
+        { kind: 'pos', label: 'Намерение', code: "I'm heading out / I'm about to + V", note: "В речи часто звучит как I'm gonna" },
+        { kind: 'neg', label: 'Отказ', code: "I'm good / Not right now", note: 'Вежливый ответ в США' },
+        { kind: 'q', label: 'Уточнение', code: 'Sound good? / You good?', note: 'Быстрая проверка плана' },
+      ],
+      russianComparison:
+        "Вместо тяжёлых фраз вроде «Я сейчас ухожу по делам» в США часто говорят «I'm heading out».",
+      commonMistakes: [
+        { bad: 'I am going to home.', good: "I'm heading home.", why: 'Перед home не нужен предлог to.' },
+        { bad: 'I have a question for ask.', good: 'I have a quick question.', why: 'Естественнее сказать quick question.' },
+      ],
+      examples: [
+        { en: "I'm heading out.", ru: 'Я выхожу.' },
+        { en: 'Sounds good.', ru: 'Договорились / Мне подходит.' },
+      ],
+    },
+    exercises: [
+      {
+        id: 'a0-us-1',
+        ru: 'Я выхожу.',
+        en: 'I am heading out.',
+        accept: ["I'm heading out.", "I'm heading out", 'Heading out.'],
+        context: 'Разговорная связка',
+        hint: 'Популярная фраза en-US -> heading out',
+        tip: "Вместо длинного «I am leaving the house» в США часто говорят I'm heading out.",
+        grammarTag: 'en-US chunks',
+        choices: ['I am heading out.', 'I am going out home.', 'I head to out.', "I'm outing."],
+      },
+      {
+        id: 'a0-us-2',
+        ru: 'Мне подходит.',
+        en: 'Sounds good.',
+        accept: ['Sound good.', 'Sounds good to me.', 'Works for me.'],
+        context: 'Согласие',
+        hint: 'Короткое подтверждение плана',
+        tip: 'Sounds good или Works for me — стандартный ответ на предложение.',
+        grammarTag: 'en-US chunks',
+        choices: ['Sounds good.', 'It sounds well.', 'I sound good.', 'Good sound.'],
+      },
+      {
+        id: 'a0-us-3',
+        ru: 'Не, спасибо, я в порядке (не надо).',
+        en: "I'm good.",
+        accept: ["I'm good.", 'Not right now.', "I'm good, thanks."],
+        context: 'Отказ',
+        hint: 'Разговорный отказ в США',
+        tip: "В кафе или магазине I'm good часто означает «нет, спасибо, больше ничего не нужно».",
+        grammarTag: 'en-US chunks',
+        choices: ["I'm good.", 'I am welling.', 'No good me.', 'I stay good.'],
+      },
+    ],
   },
 ];
